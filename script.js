@@ -102,7 +102,7 @@ playgame(userchoice);
         
         userchoice++;
         document.getElementById('myscore').innerText = userchoice;
-        msgg.innerText = 'You win';
+        msgg.innerText = 'You win by mistake';
         msgg.style.color = 'orange';
     } else {
         
